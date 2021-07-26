@@ -6,6 +6,7 @@ We will first discuss how RRT operates. The algorithm starts by building a tree 
 
 The algorithm begins by setting up the start and goal location. A root node is created from the start location. The configuration space for this application is the 3D space in which the robot operates. So, each node in the RRT algorithm is nothing but points in 3D. 
 
+<img width="600" alt="RRT* Pseudo code" src="https://github.com/kedar2017/RRT_Robot_Trajectory_Planning/blob/main/GIF_Video_Image/RRT_High_Level.svg">
  
 A nearest node is selected from the existing tree as the potential parent of the randomly sampled node. 
  
