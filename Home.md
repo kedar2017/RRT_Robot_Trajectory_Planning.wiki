@@ -53,4 +53,6 @@ Just as an example, consider the below poses where the robot is obstructed from 
 If the robot poses don’t collide with the obstacle for all the sampled points on new edge, the condition# 3 in the collision check algorithm is passed and hence, the newly sampled random node is added to the tree. The tree keeps expanding in similar manner till it approaches the goal node. 
 The simulation below shows the start and goal nodes are represented by small blue spheres and the larger red spheres represent obstacles. The robot starts from ‘start node’ and navigates through the configuration space, on an optimal path found out by RRT. The brown colored ‘X’ marks represent the robot’s joints. As can be clearly seen in the GIF, the optimal path avoids interference of the robot with all obstacles. 
 
+<img width="600" alt="RRT* Pseudo code" src="https://github.com/kedar2017/RRT_Robot_Trajectory_Planning/blob/main/Robot_RRT_Continuous.gif"> 
 
+<img width="600" alt="RRT* Pseudo code" src="https://github.com/kedar2017/RRT_Robot_Trajectory_Planning/blob/main/Robot_RRT_Discrete.gif"> 
